@@ -1,0 +1,762 @@
+{
+  "source_file": "h3M00JI8Iwo.txt",
+  "statistics": {
+    "char_count": 12425,
+    "word_count": 2991,
+    "sentence_count": 354,
+    "entity_count": 108,
+    "noun_chunk_count": 813
+  },
+  "entities": [
+    {
+      "text": "about roughly three decades",
+      "label": "DATE",
+      "start": 384,
+      "end": 411
+    },
+    {
+      "text": "Fellow New Yorkers",
+      "label": "ORG",
+      "start": 795,
+      "end": 813
+    },
+    {
+      "text": "Three",
+      "label": "CARDINAL",
+      "start": 1350,
+      "end": 1355
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 1357,
+      "end": 1360
+    },
+    {
+      "text": "One",
+      "label": "CARDINAL",
+      "start": 1517,
+      "end": 1520
+    },
+    {
+      "text": "Michael Feltz",
+      "label": "PERSON",
+      "start": 1585,
+      "end": 1598
+    },
+    {
+      "text": "Ian",
+      "label": "PERSON",
+      "start": 1710,
+      "end": 1713
+    },
+    {
+      "text": "Ian",
+      "label": "PERSON",
+      "start": 1715,
+      "end": 1718
+    },
+    {
+      "text": "One",
+      "label": "CARDINAL",
+      "start": 2262,
+      "end": 2265
+    },
+    {
+      "text": "Jeff Johnson",
+      "label": "PERSON",
+      "start": 2466,
+      "end": 2478
+    },
+    {
+      "text": "three",
+      "label": "CARDINAL",
+      "start": 2502,
+      "end": 2507
+    },
+    {
+      "text": "50-50",
+      "label": "CARDINAL",
+      "start": 2599,
+      "end": 2604
+    },
+    {
+      "text": "three",
+      "label": "CARDINAL",
+      "start": 2632,
+      "end": 2637
+    },
+    {
+      "text": "100%",
+      "label": "PERCENT",
+      "start": 2969,
+      "end": 2973
+    },
+    {
+      "text": "100%",
+      "label": "PERCENT",
+      "start": 2975,
+      "end": 2979
+    },
+    {
+      "text": "Jeff Johnson",
+      "label": "PERSON",
+      "start": 2981,
+      "end": 2993
+    },
+    {
+      "text": "100%",
+      "label": "PERCENT",
+      "start": 3094,
+      "end": 3098
+    },
+    {
+      "text": "Versus Ian",
+      "label": "PERSON",
+      "start": 3100,
+      "end": 3110
+    },
+    {
+      "text": "Classic Ian",
+      "label": "PERSON",
+      "start": 3172,
+      "end": 3183
+    },
+    {
+      "text": "Classic",
+      "label": "PRODUCT",
+      "start": 3185,
+      "end": 3192
+    },
+    {
+      "text": "Ian",
+      "label": "PERSON",
+      "start": 3194,
+      "end": 3197
+    },
+    {
+      "text": "Ian",
+      "label": "PERSON",
+      "start": 3475,
+      "end": 3478
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 3493,
+      "end": 3498
+    },
+    {
+      "text": "First",
+      "label": "ORDINAL",
+      "start": 3529,
+      "end": 3534
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 3573,
+      "end": 3578
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 3800,
+      "end": 3805
+    },
+    {
+      "text": "Alexander the Great",
+      "label": "ORG",
+      "start": 3865,
+      "end": 3884
+    },
+    {
+      "text": "Ted",
+      "label": "PERSON",
+      "start": 3936,
+      "end": 3939
+    },
+    {
+      "text": "one second ago",
+      "label": "DATE",
+      "start": 4744,
+      "end": 4758
+    },
+    {
+      "text": "this day",
+      "label": "DATE",
+      "start": 4909,
+      "end": 4917
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 5077,
+      "end": 5080
+    },
+    {
+      "text": "Three",
+      "label": "CARDINAL",
+      "start": 5175,
+      "end": 5180
+    },
+    {
+      "text": "days",
+      "label": "DATE",
+      "start": 5454,
+      "end": 5458
+    },
+    {
+      "text": "a million",
+      "label": "CARDINAL",
+      "start": 5837,
+      "end": 5846
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 6067,
+      "end": 6072
+    },
+    {
+      "text": "two seconds",
+      "label": "TIME",
+      "start": 6360,
+      "end": 6371
+    },
+    {
+      "text": "Ashley",
+      "label": "PERSON",
+      "start": 6553,
+      "end": 6559
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 6573,
+      "end": 6576
+    },
+    {
+      "text": "One",
+      "label": "CARDINAL",
+      "start": 6587,
+      "end": 6590
+    },
+    {
+      "text": "Second",
+      "label": "ORDINAL",
+      "start": 6645,
+      "end": 6651
+    },
+    {
+      "text": "Nangira",
+      "label": "PERSON",
+      "start": 6693,
+      "end": 6700
+    },
+    {
+      "text": "Nangira",
+      "label": "PERSON",
+      "start": 6725,
+      "end": 6732
+    },
+    {
+      "text": "Third",
+      "label": "ORDINAL",
+      "start": 6770,
+      "end": 6775
+    },
+    {
+      "text": "third",
+      "label": "ORDINAL",
+      "start": 6777,
+      "end": 6782
+    },
+    {
+      "text": "three",
+      "label": "CARDINAL",
+      "start": 6896,
+      "end": 6901
+    },
+    {
+      "text": "First",
+      "label": "ORDINAL",
+      "start": 6912,
+      "end": 6917
+    },
+    {
+      "text": "Ashley",
+      "label": "PERSON",
+      "start": 6978,
+      "end": 6984
+    },
+    {
+      "text": "Ashley",
+      "label": "PERSON",
+      "start": 7025,
+      "end": 7031
+    },
+    {
+      "text": "Ashley",
+      "label": "PERSON",
+      "start": 7043,
+      "end": 7049
+    },
+    {
+      "text": "Ashley",
+      "label": "PERSON",
+      "start": 7126,
+      "end": 7132
+    },
+    {
+      "text": "Ashley",
+      "label": "PERSON",
+      "start": 7203,
+      "end": 7209
+    },
+    {
+      "text": "third",
+      "label": "ORDINAL",
+      "start": 7230,
+      "end": 7235
+    },
+    {
+      "text": "Ashley",
+      "label": "PERSON",
+      "start": 7260,
+      "end": 7266
+    },
+    {
+      "text": "Ashley",
+      "label": "PERSON",
+      "start": 7308,
+      "end": 7314
+    },
+    {
+      "text": "Ashley",
+      "label": "PERSON",
+      "start": 7347,
+      "end": 7353
+    },
+    {
+      "text": "Ashley",
+      "label": "PERSON",
+      "start": 7427,
+      "end": 7433
+    },
+    {
+      "text": "Nangira",
+      "label": "PERSON",
+      "start": 7478,
+      "end": 7485
+    },
+    {
+      "text": "Nangira",
+      "label": "PERSON",
+      "start": 7518,
+      "end": 7525
+    },
+    {
+      "text": "Nangira",
+      "label": "PERSON",
+      "start": 8094,
+      "end": 8101
+    },
+    {
+      "text": "Three days ago",
+      "label": "DATE",
+      "start": 8103,
+      "end": 8117
+    },
+    {
+      "text": "Dallas",
+      "label": "GPE",
+      "start": 8135,
+      "end": 8141
+    },
+    {
+      "text": "Texas",
+      "label": "GPE",
+      "start": 8143,
+      "end": 8148
+    },
+    {
+      "text": "Dallas",
+      "label": "GPE",
+      "start": 8150,
+      "end": 8156
+    },
+    {
+      "text": "Texas",
+      "label": "GPE",
+      "start": 8158,
+      "end": 8163
+    },
+    {
+      "text": "Netflix",
+      "label": "GPE",
+      "start": 8460,
+      "end": 8467
+    },
+    {
+      "text": "Bob Dylan",
+      "label": "PERSON",
+      "start": 8622,
+      "end": 8631
+    },
+    {
+      "text": "Bob Dylan",
+      "label": "PERSON",
+      "start": 8654,
+      "end": 8663
+    },
+    {
+      "text": "Bob Dylan",
+      "label": "PERSON",
+      "start": 8665,
+      "end": 8674
+    },
+    {
+      "text": "Bob Dylan",
+      "label": "PERSON",
+      "start": 8849,
+      "end": 8858
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 9032,
+      "end": 9037
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 9056,
+      "end": 9061
+    },
+    {
+      "text": "Ted",
+      "label": "PERSON",
+      "start": 9152,
+      "end": 9155
+    },
+    {
+      "text": "Jeff",
+      "label": "PERSON",
+      "start": 9221,
+      "end": 9225
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 9714,
+      "end": 9717
+    },
+    {
+      "text": "Jeff",
+      "label": "PERSON",
+      "start": 9959,
+      "end": 9963
+    },
+    {
+      "text": "Frisbee",
+      "label": "PRODUCT",
+      "start": 10072,
+      "end": 10079
+    },
+    {
+      "text": "Amazon",
+      "label": "ORG",
+      "start": 10097,
+      "end": 10103
+    },
+    {
+      "text": "two day",
+      "label": "DATE",
+      "start": 10115,
+      "end": 10122
+    },
+    {
+      "text": "87 cents",
+      "label": "MONEY",
+      "start": 10133,
+      "end": 10141
+    },
+    {
+      "text": "1.5",
+      "label": "CARDINAL",
+      "start": 10152,
+      "end": 10155
+    },
+    {
+      "text": "Frisbee",
+      "label": "PRODUCT",
+      "start": 10197,
+      "end": 10204
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 10256,
+      "end": 10261
+    },
+    {
+      "text": "Dylan",
+      "label": "PERSON",
+      "start": 10268,
+      "end": 10273
+    },
+    {
+      "text": "Dylan",
+      "label": "PERSON",
+      "start": 10301,
+      "end": 10306
+    },
+    {
+      "text": "Frisbee",
+      "label": "PRODUCT",
+      "start": 10312,
+      "end": 10319
+    },
+    {
+      "text": "Dylan",
+      "label": "PERSON",
+      "start": 10517,
+      "end": 10522
+    },
+    {
+      "text": "Brett",
+      "label": "PERSON",
+      "start": 10782,
+      "end": 10787
+    },
+    {
+      "text": "Brett",
+      "label": "PERSON",
+      "start": 10801,
+      "end": 10806
+    },
+    {
+      "text": "Brett",
+      "label": "PERSON",
+      "start": 10808,
+      "end": 10813
+    },
+    {
+      "text": "Jeff Johnson",
+      "label": "PERSON",
+      "start": 10853,
+      "end": 10865
+    },
+    {
+      "text": "Brett",
+      "label": "PERSON",
+      "start": 10960,
+      "end": 10965
+    },
+    {
+      "text": "Brett",
+      "label": "PERSON",
+      "start": 11032,
+      "end": 11037
+    },
+    {
+      "text": "Two",
+      "label": "CARDINAL",
+      "start": 11039,
+      "end": 11042
+    },
+    {
+      "text": "Brett",
+      "label": "PERSON",
+      "start": 11074,
+      "end": 11079
+    },
+    {
+      "text": "Brett",
+      "label": "PERSON",
+      "start": 11152,
+      "end": 11157
+    },
+    {
+      "text": "Brett",
+      "label": "PERSON",
+      "start": 11308,
+      "end": 11313
+    },
+    {
+      "text": "Jeff",
+      "label": "PERSON",
+      "start": 11626,
+      "end": 11630
+    },
+    {
+      "text": "Jeff",
+      "label": "PERSON",
+      "start": 11709,
+      "end": 11713
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 11730,
+      "end": 11733
+    },
+    {
+      "text": "Nansira",
+      "label": "PERSON",
+      "start": 11797,
+      "end": 11804
+    },
+    {
+      "text": "six",
+      "label": "CARDINAL",
+      "start": 11863,
+      "end": 11866
+    },
+    {
+      "text": "Brett",
+      "label": "PERSON",
+      "start": 11872,
+      "end": 11877
+    },
+    {
+      "text": "Brett",
+      "label": "ORG",
+      "start": 11917,
+      "end": 11922
+    },
+    {
+      "text": "Jeff",
+      "label": "PERSON",
+      "start": 11947,
+      "end": 11951
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 12035,
+      "end": 12040
+    },
+    {
+      "text": "Brett",
+      "label": "PERSON",
+      "start": 12116,
+      "end": 12121
+    },
+    {
+      "text": "Brakabama",
+      "label": "ORG",
+      "start": 12298,
+      "end": 12307
+    },
+    {
+      "text": "Brett",
+      "label": "PERSON",
+      "start": 12368,
+      "end": 12373
+    }
+  ],
+  "entity_types": {
+    "DATE": 6,
+    "ORG": 5,
+    "CARDINAL": 18,
+    "PERSON": 51,
+    "PERCENT": 3,
+    "PRODUCT": 4,
+    "ORDINAL": 14,
+    "TIME": 1,
+    "GPE": 5,
+    "MONEY": 1
+  },
+  "pos_distribution": {
+    "SPACE": 1,
+    "PRON": 508,
+    "AUX": 208,
+    "VERB": 377,
+    "ADP": 188,
+    "DET": 169,
+    "NOUN": 381,
+    "PART": 95,
+    "ADJ": 131,
+    "PUNCT": 541,
+    "CCONJ": 60,
+    "INTJ": 34,
+    "ADV": 122,
+    "NUM": 32,
+    "SCONJ": 52,
+    "PROPN": 92,
+    "SYM": 1
+  },
+  "sentences": [
+    "I am build as the world's greatest mind reader, but guess what?",
+    "I can't read minds.",
+    "What I can do is read people.",
+    "And people ask a question all the time, which is, were you born with this?",
+    "And the answer is, no, of course not.",
+    "Absolutely not.",
+    "I do not possess any supernatural powers.",
+    "I am not a psychic.",
+    "This is a learnable skill that I feel anyone could do, but I have applied for about roughly three decades at reverse engineering the human mind.",
+    "If I know how you think, I know what you think."
+  ],
+  "noun_chunks": [
+    " I",
+    "the world's greatest mind reader",
+    "I",
+    "minds",
+    "What",
+    "I",
+    "people",
+    "people",
+    "a question",
+    "which",
+    "you",
+    "this",
+    "the answer",
+    "course",
+    "I",
+    "any supernatural powers",
+    "I",
+    "This",
+    "a learnable skill",
+    "that",
+    "I",
+    "anyone",
+    "I",
+    "about roughly three decades",
+    "the human mind",
+    "I",
+    "you",
+    "I",
+    "what",
+    "you",
+    "I",
+    "each",
+    "you",
+    "this room",
+    "a question",
+    "we",
+    "a deep breath",
+    "a deep breath",
+    "your eyes",
+    "little zen mode",
+    "I",
+    "you",
+    "people",
+    "trust issues",
+    "eyes",
+    "their wallets",
+    "phones",
+    "Fellow New Yorkers",
+    "my question",
+    "you"
+  ],
+  "key_insights": {
+    "most_common_entity_type": "PERSON",
+    "has_person_mentions": true,
+    "has_organization_mentions": true,
+    "has_location_mentions": true,
+    "has_date_time_mentions": true
+  }
+}

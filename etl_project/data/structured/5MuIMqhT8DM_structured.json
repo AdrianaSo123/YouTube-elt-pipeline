@@ -1,0 +1,514 @@
+{
+  "source_file": "5MuIMqhT8DM.txt",
+  "statistics": {
+    "char_count": 14792,
+    "word_count": 2970,
+    "sentence_count": 168,
+    "entity_count": 67,
+    "noun_chunk_count": 769
+  },
+  "entities": [
+    {
+      "text": "five hours",
+      "label": "TIME",
+      "start": 80,
+      "end": 90
+    },
+    {
+      "text": "seven hours",
+      "label": "TIME",
+      "start": 157,
+      "end": 168
+    },
+    {
+      "text": "just four to five hours",
+      "label": "CARDINAL",
+      "start": 215,
+      "end": 238
+    },
+    {
+      "text": "ten years",
+      "label": "DATE",
+      "start": 307,
+      "end": 316
+    },
+    {
+      "text": "a decade",
+      "label": "DATE",
+      "start": 368,
+      "end": 376
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 556,
+      "end": 561
+    },
+    {
+      "text": "the past ten or so years",
+      "label": "DATE",
+      "start": 906,
+      "end": 930
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 1545,
+      "end": 1548
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 1552,
+      "end": 1555
+    },
+    {
+      "text": "a full eight hours",
+      "label": "TIME",
+      "start": 1664,
+      "end": 1682
+    },
+    {
+      "text": "the next day",
+      "label": "DATE",
+      "start": 1887,
+      "end": 1899
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 2241,
+      "end": 2244
+    },
+    {
+      "text": "40%",
+      "label": "PERCENT",
+      "start": 2303,
+      "end": 2306
+    },
+    {
+      "text": "40%",
+      "label": "PERCENT",
+      "start": 2615,
+      "end": 2618
+    },
+    {
+      "text": "a full night",
+      "label": "TIME",
+      "start": 3061,
+      "end": 3073
+    },
+    {
+      "text": "second",
+      "label": "ORDINAL",
+      "start": 3559,
+      "end": 3565
+    },
+    {
+      "text": "a full eight hours",
+      "label": "TIME",
+      "start": 3604,
+      "end": 3622
+    },
+    {
+      "text": "night",
+      "label": "TIME",
+      "start": 4207,
+      "end": 4212
+    },
+    {
+      "text": "about one",
+      "label": "CARDINAL",
+      "start": 4561,
+      "end": 4570
+    },
+    {
+      "text": "only last year",
+      "label": "DATE",
+      "start": 4959,
+      "end": 4973
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 5015,
+      "end": 5018
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 5763,
+      "end": 5766
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 6786,
+      "end": 6789
+    },
+    {
+      "text": "one hour",
+      "label": "TIME",
+      "start": 7081,
+      "end": 7089
+    },
+    {
+      "text": "1.6 billion",
+      "label": "CARDINAL",
+      "start": 7141,
+      "end": 7152
+    },
+    {
+      "text": "70",
+      "label": "CARDINAL",
+      "start": 7167,
+      "end": 7169
+    },
+    {
+      "text": "Daylight Savings Time",
+      "label": "ORG",
+      "start": 7210,
+      "end": 7231
+    },
+    {
+      "text": "the spring",
+      "label": "DATE",
+      "start": 7240,
+      "end": 7250
+    },
+    {
+      "text": "one hour",
+      "label": "TIME",
+      "start": 7264,
+      "end": 7272
+    },
+    {
+      "text": "24%",
+      "label": "PERCENT",
+      "start": 7302,
+      "end": 7305
+    },
+    {
+      "text": "21%",
+      "label": "PERCENT",
+      "start": 7405,
+      "end": 7408
+    },
+    {
+      "text": "an entire night",
+      "label": "TIME",
+      "start": 8228,
+      "end": 8243
+    },
+    {
+      "text": "four hours",
+      "label": "TIME",
+      "start": 8298,
+      "end": 8308
+    },
+    {
+      "text": "one single night",
+      "label": "TIME",
+      "start": 8313,
+      "end": 8329
+    },
+    {
+      "text": "10%",
+      "label": "PERCENT",
+      "start": 8464,
+      "end": 8467
+    },
+    {
+      "text": "20%",
+      "label": "PERCENT",
+      "start": 8478,
+      "end": 8481
+    },
+    {
+      "text": "70%",
+      "label": "PERCENT",
+      "start": 8495,
+      "end": 8498
+    },
+    {
+      "text": "the World Health Organization",
+      "label": "ORG",
+      "start": 8922,
+      "end": 8951
+    },
+    {
+      "text": "millions",
+      "label": "CARDINAL",
+      "start": 9269,
+      "end": 9277
+    },
+    {
+      "text": "six hours",
+      "label": "TIME",
+      "start": 9741,
+      "end": 9750
+    },
+    {
+      "text": "one week",
+      "label": "DATE",
+      "start": 9772,
+      "end": 9780
+    },
+    {
+      "text": "a full eight hours",
+      "label": "TIME",
+      "start": 9900,
+      "end": 9918
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 9952,
+      "end": 9955
+    },
+    {
+      "text": "First",
+      "label": "ORDINAL",
+      "start": 9975,
+      "end": 9980
+    },
+    {
+      "text": "711",
+      "label": "CARDINAL",
+      "start": 10007,
+      "end": 10010
+    },
+    {
+      "text": "second",
+      "label": "ORDINAL",
+      "start": 10081,
+      "end": 10087
+    },
+    {
+      "text": "about half",
+      "label": "CARDINAL",
+      "start": 10104,
+      "end": 10114
+    },
+    {
+      "text": "half",
+      "label": "CARDINAL",
+      "start": 10183,
+      "end": 10187
+    },
+    {
+      "text": "daily",
+      "label": "DATE",
+      "start": 10971,
+      "end": 10976
+    },
+    {
+      "text": "night",
+      "label": "TIME",
+      "start": 11246,
+      "end": 11251
+    },
+    {
+      "text": "the day",
+      "label": "DATE",
+      "start": 11273,
+      "end": 11280
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 11288,
+      "end": 11291
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 11322,
+      "end": 11327
+    },
+    {
+      "text": "weekday",
+      "label": "DATE",
+      "start": 11424,
+      "end": 11431
+    },
+    {
+      "text": "the weekend",
+      "label": "DATE",
+      "start": 11435,
+      "end": 11446
+    },
+    {
+      "text": "second",
+      "label": "ORDINAL",
+      "start": 11557,
+      "end": 11563
+    },
+    {
+      "text": "about two to",
+      "label": "CARDINAL",
+      "start": 11629,
+      "end": 11641
+    },
+    {
+      "text": "Fahrenheit",
+      "label": "PERSON",
+      "start": 11656,
+      "end": 11666
+    },
+    {
+      "text": "around 65 degrees",
+      "label": "QUANTITY",
+      "start": 11852,
+      "end": 11869
+    },
+    {
+      "text": "about 18 degrees Celsius",
+      "label": "QUANTITY",
+      "start": 11873,
+      "end": 11897
+    },
+    {
+      "text": "the 21st century",
+      "label": "DATE",
+      "start": 12558,
+      "end": 12574
+    },
+    {
+      "text": "a full night",
+      "label": "TIME",
+      "start": 12632,
+      "end": 12644
+    },
+    {
+      "text": "swiss",
+      "label": "NORP",
+      "start": 12798,
+      "end": 12803
+    },
+    {
+      "text": "second",
+      "label": "ORDINAL",
+      "start": 13039,
+      "end": 13045
+    },
+    {
+      "text": "late at night",
+      "label": "TIME",
+      "start": 13283,
+      "end": 13296
+    },
+    {
+      "text": "First",
+      "label": "ORDINAL",
+      "start": 13589,
+      "end": 13594
+    },
+    {
+      "text": "Matt",
+      "label": "PERSON",
+      "start": 14752,
+      "end": 14756
+    }
+  ],
+  "entity_types": {
+    "TIME": 16,
+    "CARDINAL": 17,
+    "DATE": 13,
+    "PERCENT": 7,
+    "ORDINAL": 7,
+    "ORG": 2,
+    "PERSON": 2,
+    "QUANTITY": 2,
+    "NORP": 1
+  },
+  "pos_distribution": {
+    "SPACE": 1,
+    "VERB": 312,
+    "PRON": 360,
+    "ADV": 194,
+    "PUNCT": 236,
+    "INTJ": 14,
+    "AUX": 208,
+    "PART": 71,
+    "ADP": 300,
+    "NOUN": 579,
+    "NUM": 40,
+    "DET": 224,
+    "ADJ": 221,
+    "CCONJ": 125,
+    "SCONJ": 70,
+    "PROPN": 16
+  },
+  "sentences": [
+    "Thank you very much.",
+    "Well, I would like to start with testicles.",
+    "Men who sleep five hours a night have significantly smaller testicles than those who sleep seven hours or more.",
+    "In addition, men who routinely sleep just four to five hours a night will have a level of testosterone, which is that of someone ten years their senior.",
+    "So a lack of sleep will age a man by a decade in terms of that critical aspect of wellness.",
+    "And we see equivalent impairments in female reproductive health caused by a lack of sleep.",
+    "This is the best news that I have for you today.",
+    "From this point, it may only get worse.",
+    "Not only will I tell you about the wonderfully good things that happen when you get sleep, but the alarmingly bad things that happen when you don't get enough, both for your brain and for your body.",
+    "Let me start with the brain and the functions of learning in memory."
+  ],
+  "noun_chunks": [
+    "you",
+    "I",
+    "testicles",
+    "Men",
+    "who",
+    "significantly smaller testicles",
+    "those",
+    "who",
+    "seven hours",
+    "addition",
+    "men",
+    "who",
+    "a level",
+    "testosterone",
+    "which",
+    "that",
+    "someone",
+    "a lack",
+    "sleep",
+    "a man",
+    "a decade",
+    "terms",
+    "that critical aspect",
+    "wellness",
+    "we",
+    "equivalent impairments",
+    "female reproductive health",
+    "a lack",
+    "sleep",
+    "This",
+    "the best news",
+    "that",
+    "I",
+    "you",
+    "this point",
+    "it",
+    "I",
+    "you",
+    "the wonderfully good things",
+    "that",
+    "you",
+    "sleep",
+    "the alarmingly bad things",
+    "that",
+    "you",
+    "your brain",
+    "your body",
+    "me",
+    "the brain",
+    "the functions"
+  ],
+  "key_insights": {
+    "most_common_entity_type": "CARDINAL",
+    "has_person_mentions": true,
+    "has_organization_mentions": true,
+    "has_location_mentions": false,
+    "has_date_time_mentions": true
+  }
+}

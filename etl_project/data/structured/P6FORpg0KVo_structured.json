@@ -1,0 +1,682 @@
+{
+  "source_file": "P6FORpg0KVo.txt",
+  "statistics": {
+    "char_count": 13007,
+    "word_count": 2746,
+    "sentence_count": 169,
+    "entity_count": 94,
+    "noun_chunk_count": 741
+  },
+  "entities": [
+    {
+      "text": "Guatemala",
+      "label": "GPE",
+      "start": 14,
+      "end": 23
+    },
+    {
+      "text": "Guatemala",
+      "label": "GPE",
+      "start": 76,
+      "end": 85
+    },
+    {
+      "text": "Guantanamo",
+      "label": "FAC",
+      "start": 153,
+      "end": 163
+    },
+    {
+      "text": "Guatemala",
+      "label": "GPE",
+      "start": 189,
+      "end": 198
+    },
+    {
+      "text": "Mexico",
+      "label": "GPE",
+      "start": 214,
+      "end": 220
+    },
+    {
+      "text": "Americans",
+      "label": "NORP",
+      "start": 233,
+      "end": 242
+    },
+    {
+      "text": "Americans",
+      "label": "NORP",
+      "start": 328,
+      "end": 337
+    },
+    {
+      "text": "Mexico",
+      "label": "GPE",
+      "start": 378,
+      "end": 384
+    },
+    {
+      "text": "Mexico",
+      "label": "GPE",
+      "start": 387,
+      "end": 393
+    },
+    {
+      "text": "US",
+      "label": "GPE",
+      "start": 409,
+      "end": 411
+    },
+    {
+      "text": "Mexico",
+      "label": "GPE",
+      "start": 450,
+      "end": 456
+    },
+    {
+      "text": "Mexico",
+      "label": "GPE",
+      "start": 458,
+      "end": 464
+    },
+    {
+      "text": "Guatemala",
+      "label": "GPE",
+      "start": 503,
+      "end": 512
+    },
+    {
+      "text": "Mexican",
+      "label": "NORP",
+      "start": 611,
+      "end": 618
+    },
+    {
+      "text": "Guatemala",
+      "label": "GPE",
+      "start": 625,
+      "end": 634
+    },
+    {
+      "text": "US",
+      "label": "GPE",
+      "start": 1434,
+      "end": 1436
+    },
+    {
+      "text": "PhD",
+      "label": "WORK_OF_ART",
+      "start": 1458,
+      "end": 1461
+    },
+    {
+      "text": "about 10 years ago",
+      "label": "DATE",
+      "start": 1512,
+      "end": 1530
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 1679,
+      "end": 1684
+    },
+    {
+      "text": "Carnegie Mellon University",
+      "label": "ORG",
+      "start": 1786,
+      "end": 1812
+    },
+    {
+      "text": "PhD",
+      "label": "WORK_OF_ART",
+      "start": 1852,
+      "end": 1855
+    },
+    {
+      "text": "Severin",
+      "label": "PRODUCT",
+      "start": 1865,
+      "end": 1872
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 2060,
+      "end": 2065
+    },
+    {
+      "text": "North America",
+      "label": "LOC",
+      "start": 2320,
+      "end": 2333
+    },
+    {
+      "text": "One",
+      "label": "CARDINAL",
+      "start": 2479,
+      "end": 2482
+    },
+    {
+      "text": "about two billion",
+      "label": "CARDINAL",
+      "start": 2539,
+      "end": 2556
+    },
+    {
+      "text": "English",
+      "label": "LANGUAGE",
+      "start": 2692,
+      "end": 2699
+    },
+    {
+      "text": "About 80%",
+      "label": "PERCENT",
+      "start": 2701,
+      "end": 2710
+    },
+    {
+      "text": "English",
+      "label": "LANGUAGE",
+      "start": 2732,
+      "end": 2739
+    },
+    {
+      "text": "English",
+      "label": "LANGUAGE",
+      "start": 2855,
+      "end": 2862
+    },
+    {
+      "text": "English",
+      "label": "LANGUAGE",
+      "start": 2899,
+      "end": 2906
+    },
+    {
+      "text": "English",
+      "label": "LANGUAGE",
+      "start": 2983,
+      "end": 2990
+    },
+    {
+      "text": "English",
+      "label": "LANGUAGE",
+      "start": 3199,
+      "end": 3206
+    },
+    {
+      "text": "English",
+      "label": "LANGUAGE",
+      "start": 3569,
+      "end": 3576
+    },
+    {
+      "text": "Duelingo",
+      "label": "PERSON",
+      "start": 4203,
+      "end": 4211
+    },
+    {
+      "text": "Duelingo",
+      "label": "PERSON",
+      "start": 4278,
+      "end": 4286
+    },
+    {
+      "text": "Duelingo",
+      "label": "PERSON",
+      "start": 4623,
+      "end": 4631
+    },
+    {
+      "text": "US",
+      "label": "GPE",
+      "start": 4831,
+      "end": 4833
+    },
+    {
+      "text": "Canada",
+      "label": "GPE",
+      "start": 4838,
+      "end": 4844
+    },
+    {
+      "text": "Brazil",
+      "label": "GPE",
+      "start": 4938,
+      "end": 4944
+    },
+    {
+      "text": "Vietnam",
+      "label": "GPE",
+      "start": 4948,
+      "end": 4955
+    },
+    {
+      "text": "Guatemala",
+      "label": "GPE",
+      "start": 4959,
+      "end": 4968
+    },
+    {
+      "text": "TikTok",
+      "label": "ORG",
+      "start": 5511,
+      "end": 5517
+    },
+    {
+      "text": "Instagram",
+      "label": "ORG",
+      "start": 5519,
+      "end": 5528
+    },
+    {
+      "text": "Duelingo",
+      "label": "PERSON",
+      "start": 5882,
+      "end": 5890
+    },
+    {
+      "text": "Instagram",
+      "label": "ORG",
+      "start": 6125,
+      "end": 6134
+    },
+    {
+      "text": "TikTok",
+      "label": "ORG",
+      "start": 6136,
+      "end": 6142
+    },
+    {
+      "text": "One",
+      "label": "CARDINAL",
+      "start": 6309,
+      "end": 6312
+    },
+    {
+      "text": "zero",
+      "label": "CARDINAL",
+      "start": 6699,
+      "end": 6703
+    },
+    {
+      "text": "Snapchat",
+      "label": "PERSON",
+      "start": 6851,
+      "end": 6859
+    },
+    {
+      "text": "every day",
+      "label": "DATE",
+      "start": 6941,
+      "end": 6950
+    },
+    {
+      "text": "Duolingo",
+      "label": "GPE",
+      "start": 7017,
+      "end": 7025
+    },
+    {
+      "text": "3 million",
+      "label": "CARDINAL",
+      "start": 7040,
+      "end": 7049
+    },
+    {
+      "text": "daily",
+      "label": "DATE",
+      "start": 7050,
+      "end": 7055
+    },
+    {
+      "text": "the day",
+      "label": "DATE",
+      "start": 7135,
+      "end": 7142
+    },
+    {
+      "text": "the last year",
+      "label": "DATE",
+      "start": 7146,
+      "end": 7159
+    },
+    {
+      "text": "Japan",
+      "label": "GPE",
+      "start": 7287,
+      "end": 7292
+    },
+    {
+      "text": "Latin America",
+      "label": "LOC",
+      "start": 7331,
+      "end": 7344
+    },
+    {
+      "text": "Duolingo",
+      "label": "GPE",
+      "start": 7644,
+      "end": 7652
+    },
+    {
+      "text": "24 hours",
+      "label": "TIME",
+      "start": 8077,
+      "end": 8085
+    },
+    {
+      "text": "yesterday",
+      "label": "DATE",
+      "start": 8178,
+      "end": 8187
+    },
+    {
+      "text": "3pm",
+      "label": "TIME",
+      "start": 8191,
+      "end": 8194
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 8217,
+      "end": 8222
+    },
+    {
+      "text": "3pm",
+      "label": "TIME",
+      "start": 8226,
+      "end": 8229
+    },
+    {
+      "text": "millions of dollars",
+      "label": "MONEY",
+      "start": 8276,
+      "end": 8295
+    },
+    {
+      "text": "AI",
+      "label": "GPE",
+      "start": 8299,
+      "end": 8301
+    },
+    {
+      "text": "seven days",
+      "label": "DATE",
+      "start": 8460,
+      "end": 8470
+    },
+    {
+      "text": "Duolingo",
+      "label": "LOC",
+      "start": 8508,
+      "end": 8516
+    },
+    {
+      "text": "seven days",
+      "label": "DATE",
+      "start": 8521,
+      "end": 8531
+    },
+    {
+      "text": "Duolingo",
+      "label": "LOC",
+      "start": 8942,
+      "end": 8950
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 9450,
+      "end": 9453
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 9501,
+      "end": 9504
+    },
+    {
+      "text": "Spanish",
+      "label": "NORP",
+      "start": 9572,
+      "end": 9579
+    },
+    {
+      "text": "Duolingo",
+      "label": "GPE",
+      "start": 9699,
+      "end": 9707
+    },
+    {
+      "text": "thousands",
+      "label": "CARDINAL",
+      "start": 9747,
+      "end": 9756
+    },
+    {
+      "text": "SNL",
+      "label": "ORG",
+      "start": 9775,
+      "end": 9778
+    },
+    {
+      "text": "TikTok",
+      "label": "ORG",
+      "start": 10117,
+      "end": 10123
+    },
+    {
+      "text": "two hours",
+      "label": "TIME",
+      "start": 10507,
+      "end": 10516
+    },
+    {
+      "text": "Instagram",
+      "label": "ORG",
+      "start": 10520,
+      "end": 10529
+    },
+    {
+      "text": "90%",
+      "label": "PERCENT",
+      "start": 10671,
+      "end": 10674
+    },
+    {
+      "text": "TikTok",
+      "label": "ORG",
+      "start": 10705,
+      "end": 10711
+    },
+    {
+      "text": "20%",
+      "label": "PERCENT",
+      "start": 10737,
+      "end": 10740
+    },
+    {
+      "text": "people's internal motivation",
+      "label": "ORG",
+      "start": 10761,
+      "end": 10789
+    },
+    {
+      "text": "hundreds of millions",
+      "label": "MONEY",
+      "start": 11075,
+      "end": 11095
+    },
+    {
+      "text": "Duolingo",
+      "label": "GPE",
+      "start": 11142,
+      "end": 11150
+    },
+    {
+      "text": "Duolingo",
+      "label": "LOC",
+      "start": 11209,
+      "end": 11217
+    },
+    {
+      "text": "the United States",
+      "label": "GPE",
+      "start": 11221,
+      "end": 11238
+    },
+    {
+      "text": "US",
+      "label": "GPE",
+      "start": 11291,
+      "end": 11293
+    },
+    {
+      "text": "Duolingo",
+      "label": "GPE",
+      "start": 11454,
+      "end": 11462
+    },
+    {
+      "text": "millions",
+      "label": "CARDINAL",
+      "start": 11590,
+      "end": 11598
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 11962,
+      "end": 11967
+    },
+    {
+      "text": "Louise",
+      "label": "PERSON",
+      "start": 11990,
+      "end": 11996
+    },
+    {
+      "text": "like thousands of thousands",
+      "label": "CARDINAL",
+      "start": 12420,
+      "end": 12447
+    },
+    {
+      "text": "Salchan",
+      "label": "PERSON",
+      "start": 12825,
+      "end": 12832
+    }
+  ],
+  "entity_types": {
+    "GPE": 26,
+    "FAC": 1,
+    "NORP": 4,
+    "WORK_OF_ART": 2,
+    "DATE": 11,
+    "ORG": 10,
+    "PRODUCT": 1,
+    "ORDINAL": 1,
+    "LOC": 5,
+    "CARDINAL": 10,
+    "LANGUAGE": 7,
+    "PERCENT": 3,
+    "PERSON": 7,
+    "TIME": 4,
+    "MONEY": 2
+  },
+  "pos_distribution": {
+    "SPACE": 1,
+    "ADV": 171,
+    "PUNCT": 309,
+    "PRON": 349,
+    "AUX": 182,
+    "ADP": 249,
+    "PROPN": 86,
+    "DET": 190,
+    "ADJ": 159,
+    "NOUN": 411,
+    "PART": 101,
+    "SCONJ": 78,
+    "VERB": 338,
+    "CCONJ": 83,
+    "INTJ": 15,
+    "NUM": 25
+  },
+  "sentences": [
+    "So, I'm from Guatemala.",
+    "This is a public service announcement that is word Guatemala is.",
+    "Also, that is not where they keep the prisoners that is called Guantanamo.",
+    "Not the same place.",
+    "So, Guatemala is right below Mexico and for the Americans in the audience, I'm not the sink-in because it really applies in most ways.",
+    "For the Americans in the audience, you can think of it as Mexico's Mexico.",
+    "Just like the US doesn't want illegal immigration from Mexico, Mexico doesn't want illegal immigration from Guatemala.",
+    "It's a smaller country.",
+    "It's a poorer country.",
+    "And well, what can I tell you?"
+  ],
+  "noun_chunks": [
+    "I",
+    "Guatemala",
+    "This",
+    "a public service announcement",
+    "that",
+    "word",
+    "Guatemala",
+    "that",
+    "they",
+    "the prisoners",
+    "that",
+    "Guantanamo",
+    "Not the same place",
+    "Guatemala",
+    "Mexico",
+    "the Americans",
+    "the audience",
+    "I",
+    "the sink-in",
+    "it",
+    "most ways",
+    "the Americans",
+    "the audience",
+    "you",
+    "it",
+    "Mexico's Mexico",
+    "the US",
+    "illegal immigration",
+    "Mexico",
+    "Mexico",
+    "illegal immigration",
+    "Guatemala",
+    "It",
+    "a smaller country",
+    "It",
+    "a poorer country",
+    "what",
+    "I",
+    "you",
+    "It",
+    "much better Mexican food",
+    "Guatemala",
+    "a very poor country",
+    "a lot",
+    "people",
+    "education",
+    "something",
+    "that",
+    "equality",
+    "different social classes"
+  ],
+  "key_insights": {
+    "most_common_entity_type": "GPE",
+    "has_person_mentions": true,
+    "has_organization_mentions": true,
+    "has_location_mentions": true,
+    "has_date_time_mentions": true
+  }
+}

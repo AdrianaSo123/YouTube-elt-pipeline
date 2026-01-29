@@ -1,0 +1,633 @@
+{
+  "source_file": "P_6vDLq64gE.txt",
+  "statistics": {
+    "char_count": 18001,
+    "word_count": 3900,
+    "sentence_count": 287,
+    "entity_count": 86,
+    "noun_chunk_count": 1003
+  },
+  "entities": [
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 261,
+      "end": 266
+    },
+    {
+      "text": "Starbucks",
+      "label": "ORG",
+      "start": 693,
+      "end": 702
+    },
+    {
+      "text": "French",
+      "label": "NORP",
+      "start": 790,
+      "end": 796
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 1791,
+      "end": 1794
+    },
+    {
+      "text": "Honey",
+      "label": "ORG",
+      "start": 2025,
+      "end": 2030
+    },
+    {
+      "text": "Last year",
+      "label": "DATE",
+      "start": 2283,
+      "end": 2292
+    },
+    {
+      "text": "$997 billion",
+      "label": "MONEY",
+      "start": 2297,
+      "end": 2309
+    },
+    {
+      "text": "the United States",
+      "label": "GPE",
+      "start": 2338,
+      "end": 2355
+    },
+    {
+      "text": "$1 trillion",
+      "label": "MONEY",
+      "start": 2381,
+      "end": 2392
+    },
+    {
+      "text": "7%",
+      "label": "PERCENT",
+      "start": 2401,
+      "end": 2403
+    },
+    {
+      "text": "billions",
+      "label": "CARDINAL",
+      "start": 2436,
+      "end": 2444
+    },
+    {
+      "text": "Enron",
+      "label": "ORG",
+      "start": 2452,
+      "end": 2457
+    },
+    {
+      "text": "Mat",
+      "label": "PERSON",
+      "start": 2459,
+      "end": 2462
+    },
+    {
+      "text": "Robert Hanson",
+      "label": "PERSON",
+      "start": 2537,
+      "end": 2550
+    },
+    {
+      "text": "Aldrich Ames",
+      "label": "PERSON",
+      "start": 2554,
+      "end": 2566
+    },
+    {
+      "text": "Henry Oberlander",
+      "label": "PERSON",
+      "start": 2764,
+      "end": 2780
+    },
+    {
+      "text": "British",
+      "label": "NORP",
+      "start": 2816,
+      "end": 2823
+    },
+    {
+      "text": "Western",
+      "label": "NORP",
+      "start": 2898,
+      "end": 2905
+    },
+    {
+      "text": "Google",
+      "label": "ORG",
+      "start": 2944,
+      "end": 2950
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 3057,
+      "end": 3060
+    },
+    {
+      "text": "Henry",
+      "label": "PERSON",
+      "start": 3080,
+      "end": 3085
+    },
+    {
+      "text": "a given day",
+      "label": "DATE",
+      "start": 3733,
+      "end": 3744
+    },
+    {
+      "text": "10 to 200",
+      "label": "CARDINAL",
+      "start": 3797,
+      "end": 3806
+    },
+    {
+      "text": "three",
+      "label": "CARDINAL",
+      "start": 3913,
+      "end": 3918
+    },
+    {
+      "text": "the first 10 minutes",
+      "label": "TIME",
+      "start": 3932,
+      "end": 3952
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 3988,
+      "end": 3993
+    },
+    {
+      "text": "eight",
+      "label": "CARDINAL",
+      "start": 4250,
+      "end": 4255
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 4429,
+      "end": 4432
+    },
+    {
+      "text": "10",
+      "label": "CARDINAL",
+      "start": 4446,
+      "end": 4448
+    },
+    {
+      "text": "three",
+      "label": "CARDINAL",
+      "start": 4535,
+      "end": 4540
+    },
+    {
+      "text": "daily",
+      "label": "DATE",
+      "start": 4593,
+      "end": 4598
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 4835,
+      "end": 4838
+    },
+    {
+      "text": "centuries",
+      "label": "DATE",
+      "start": 4946,
+      "end": 4955
+    },
+    {
+      "text": "centuries",
+      "label": "DATE",
+      "start": 4960,
+      "end": 4969
+    },
+    {
+      "text": "centuries",
+      "label": "DATE",
+      "start": 4974,
+      "end": 4983
+    },
+    {
+      "text": "Dante",
+      "label": "PERSON",
+      "start": 5069,
+      "end": 5074
+    },
+    {
+      "text": "Shakespeare",
+      "label": "PERSON",
+      "start": 5076,
+      "end": 5087
+    },
+    {
+      "text": "Bible",
+      "label": "WORK_OF_ART",
+      "start": 5093,
+      "end": 5098
+    },
+    {
+      "text": "Coco",
+      "label": "PERSON",
+      "start": 5323,
+      "end": 5327
+    },
+    {
+      "text": "Coco the Gorilla",
+      "label": "PERSON",
+      "start": 5356,
+      "end": 5372
+    },
+    {
+      "text": "Coco",
+      "label": "PERSON",
+      "start": 5404,
+      "end": 5408
+    },
+    {
+      "text": "Coco",
+      "label": "PERSON",
+      "start": 5461,
+      "end": 5465
+    },
+    {
+      "text": "One year old's",
+      "label": "DATE",
+      "start": 5778,
+      "end": 5792
+    },
+    {
+      "text": "Two year olds bluff",
+      "label": "DATE",
+      "start": 5814,
+      "end": 5833
+    },
+    {
+      "text": "Five year",
+      "label": "DATE",
+      "start": 5835,
+      "end": 5844
+    },
+    {
+      "text": "Nine year",
+      "label": "DATE",
+      "start": 5894,
+      "end": 5903
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 6001,
+      "end": 6004
+    },
+    {
+      "text": "five",
+      "label": "CARDINAL",
+      "start": 6018,
+      "end": 6022
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 6281,
+      "end": 6284
+    },
+    {
+      "text": "90%",
+      "label": "PERCENT",
+      "start": 6494,
+      "end": 6497
+    },
+    {
+      "text": "only 54%",
+      "label": "PERCENT",
+      "start": 6530,
+      "end": 6538
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 6769,
+      "end": 6772
+    },
+    {
+      "text": "Lewinsky",
+      "label": "PERSON",
+      "start": 7025,
+      "end": 7033
+    },
+    {
+      "text": "American",
+      "label": "NORP",
+      "start": 7160,
+      "end": 7168
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 7230,
+      "end": 7235
+    },
+    {
+      "text": "Bill Clinton",
+      "label": "PERSON",
+      "start": 7560,
+      "end": 7572
+    },
+    {
+      "text": "Richard Nixon",
+      "label": "PERSON",
+      "start": 7617,
+      "end": 7630
+    },
+    {
+      "text": "Dominic Strauss-Con",
+      "label": "PERSON",
+      "start": 8312,
+      "end": 8331
+    },
+    {
+      "text": "Obama",
+      "label": "PERSON",
+      "start": 8337,
+      "end": 8342
+    },
+    {
+      "text": "First",
+      "label": "ORDINAL",
+      "start": 9108,
+      "end": 9113
+    },
+    {
+      "text": "Botox",
+      "label": "ORG",
+      "start": 9200,
+      "end": 9205
+    },
+    {
+      "text": "Botox",
+      "label": "PRODUCT",
+      "start": 9225,
+      "end": 9230
+    },
+    {
+      "text": "herky jerky",
+      "label": "PERSON",
+      "start": 10537,
+      "end": 10548
+    },
+    {
+      "text": "several hours",
+      "label": "TIME",
+      "start": 10854,
+      "end": 10867
+    },
+    {
+      "text": "John Edwards",
+      "label": "PERSON",
+      "start": 11542,
+      "end": 11554
+    },
+    {
+      "text": "America",
+      "label": "GPE",
+      "start": 11568,
+      "end": 11575
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 12756,
+      "end": 12759
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 13037,
+      "end": 13040
+    },
+    {
+      "text": "just one",
+      "label": "CARDINAL",
+      "start": 13311,
+      "end": 13319
+    },
+    {
+      "text": "Lyra",
+      "label": "PERSON",
+      "start": 13424,
+      "end": 13428
+    },
+    {
+      "text": "all day",
+      "label": "DATE",
+      "start": 13865,
+      "end": 13872
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 14553,
+      "end": 14556
+    },
+    {
+      "text": "Two",
+      "label": "CARDINAL",
+      "start": 14565,
+      "end": 14568
+    },
+    {
+      "text": "One",
+      "label": "CARDINAL",
+      "start": 14578,
+      "end": 14581
+    },
+    {
+      "text": "One",
+      "label": "CARDINAL",
+      "start": 14592,
+      "end": 14595
+    },
+    {
+      "text": "David Matsumoto",
+      "label": "PERSON",
+      "start": 14656,
+      "end": 14671
+    },
+    {
+      "text": "California",
+      "label": "GPE",
+      "start": 14675,
+      "end": 14685
+    },
+    {
+      "text": "Diane Downes",
+      "label": "PERSON",
+      "start": 14771,
+      "end": 14783
+    },
+    {
+      "text": "night",
+      "label": "TIME",
+      "start": 15227,
+      "end": 15232
+    },
+    {
+      "text": "Christy",
+      "label": "PERSON",
+      "start": 15266,
+      "end": 15273
+    },
+    {
+      "text": "Erin Runyon",
+      "label": "PERSON",
+      "start": 15523,
+      "end": 15534
+    },
+    {
+      "text": "third",
+      "label": "ORDINAL",
+      "start": 15710,
+      "end": 15715
+    },
+    {
+      "text": "400 pound",
+      "label": "QUANTITY",
+      "start": 16653,
+      "end": 16662
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 16842,
+      "end": 16847
+    },
+    {
+      "text": "24 hours",
+      "label": "TIME",
+      "start": 16896,
+      "end": 16904
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 17107,
+      "end": 17110
+    }
+  ],
+  "entity_types": {
+    "DATE": 13,
+    "ORG": 5,
+    "NORP": 4,
+    "CARDINAL": 22,
+    "MONEY": 2,
+    "GPE": 3,
+    "PERCENT": 3,
+    "PERSON": 23,
+    "TIME": 4,
+    "ORDINAL": 4,
+    "WORK_OF_ART": 1,
+    "PRODUCT": 1,
+    "QUANTITY": 1
+  },
+  "pos_distribution": {
+    "SPACE": 1,
+    "INTJ": 29,
+    "PUNCT": 487,
+    "ADV": 197,
+    "PRON": 558,
+    "AUX": 309,
+    "PART": 144,
+    "VERB": 526,
+    "ADP": 301,
+    "DET": 249,
+    "NOUN": 586,
+    "CCONJ": 106,
+    "SCONJ": 79,
+    "ADJ": 227,
+    "PROPN": 56,
+    "NUM": 44,
+    "SYM": 2
+  },
+  "sentences": [
+    "Okay, now I don't want to alarm anybody in this room, but it's just come to my attention that the person to your right is a liar.",
+    "So the person to your left is a liar.",
+    "Also the person sitting in your very seats is a liar.",
+    "We're all liars.",
+    "What I'm going to do today is I'm going to show you what the research says about why we're all liars, how you can become a lie spotter, and why you might want to go the extra mile and go from lie spotting to truth seeking.",
+    "And ultimately to trust building.",
+    "Now speaking of trust, ever since I wrote this book lie spotting, no one wants to meet me in person anymore.",
+    "No, no, no, no.",
+    "They say it's okay.",
+    "We'll email you."
+  ],
+  "noun_chunks": [
+    "I",
+    "anybody",
+    "this room",
+    "it",
+    "my attention",
+    "the person",
+    "your right",
+    "a liar",
+    "the person",
+    "your left",
+    "a liar",
+    "the person",
+    "your very seats",
+    "a liar",
+    "We",
+    "liars",
+    "What",
+    "I",
+    "I",
+    "you",
+    "what",
+    "the research",
+    "we",
+    "liars",
+    "you",
+    "a lie spotter",
+    "you",
+    "the extra mile",
+    "lie",
+    "truth",
+    "building",
+    "trust",
+    "I",
+    "this book lie",
+    "no one",
+    "me",
+    "person",
+    "They",
+    "it",
+    "We",
+    "you",
+    "I",
+    "a coffee date",
+    "Starbucks",
+    "My husband",
+    "honey deception",
+    "you",
+    "cooking",
+    "French cooking",
+    "we"
+  ],
+  "key_insights": {
+    "most_common_entity_type": "PERSON",
+    "has_person_mentions": true,
+    "has_organization_mentions": true,
+    "has_location_mentions": true,
+    "has_date_time_mentions": true
+  }
+}

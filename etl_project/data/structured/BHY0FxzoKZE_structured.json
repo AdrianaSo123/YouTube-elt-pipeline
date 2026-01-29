@@ -1,0 +1,358 @@
+{
+  "source_file": "BHY0FxzoKZE.txt",
+  "statistics": {
+    "char_count": 10538,
+    "word_count": 2163,
+    "sentence_count": 130,
+    "entity_count": 41,
+    "noun_chunk_count": 560
+  },
+  "entities": [
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 582,
+      "end": 587
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 857,
+      "end": 862
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 1017,
+      "end": 1020
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 1148,
+      "end": 1151
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 1193,
+      "end": 1198
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 1204,
+      "end": 1209
+    },
+    {
+      "text": "second",
+      "label": "ORDINAL",
+      "start": 1348,
+      "end": 1354
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 1423,
+      "end": 1426
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 1783,
+      "end": 1788
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 1813,
+      "end": 1818
+    },
+    {
+      "text": "a few years ago",
+      "label": "DATE",
+      "start": 2276,
+      "end": 2291
+    },
+    {
+      "text": "25 pounds",
+      "label": "QUANTITY",
+      "start": 3078,
+      "end": 3087
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 3634,
+      "end": 3639
+    },
+    {
+      "text": "25 pounds",
+      "label": "QUANTITY",
+      "start": 3915,
+      "end": 3924
+    },
+    {
+      "text": "a year and a half",
+      "label": "DATE",
+      "start": 3943,
+      "end": 3960
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 4241,
+      "end": 4246
+    },
+    {
+      "text": "million dollar",
+      "label": "MONEY",
+      "start": 4419,
+      "end": 4433
+    },
+    {
+      "text": "several years",
+      "label": "DATE",
+      "start": 5347,
+      "end": 5360
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 5513,
+      "end": 5518
+    },
+    {
+      "text": "three",
+      "label": "CARDINAL",
+      "start": 5538,
+      "end": 5543
+    },
+    {
+      "text": "Number one",
+      "label": "CARDINAL",
+      "start": 5553,
+      "end": 5563
+    },
+    {
+      "text": "at least two hours",
+      "label": "TIME",
+      "start": 5953,
+      "end": 5971
+    },
+    {
+      "text": "Starbucks",
+      "label": "ORG",
+      "start": 6138,
+      "end": 6147
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 6819,
+      "end": 6822
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 7602,
+      "end": 7605
+    },
+    {
+      "text": "401k",
+      "label": "PRODUCT",
+      "start": 8045,
+      "end": 8049
+    },
+    {
+      "text": "Wendy",
+      "label": "PERSON",
+      "start": 8187,
+      "end": 8192
+    },
+    {
+      "text": "First",
+      "label": "ORDINAL",
+      "start": 8385,
+      "end": 8390
+    },
+    {
+      "text": "three to four",
+      "label": "CARDINAL",
+      "start": 8500,
+      "end": 8513
+    },
+    {
+      "text": "30 minutes",
+      "label": "TIME",
+      "start": 8545,
+      "end": 8555
+    },
+    {
+      "text": "three to four",
+      "label": "CARDINAL",
+      "start": 9187,
+      "end": 9200
+    },
+    {
+      "text": "30 minutes",
+      "label": "TIME",
+      "start": 9215,
+      "end": 9225
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 9390,
+      "end": 9395
+    },
+    {
+      "text": "just one minute",
+      "label": "TIME",
+      "start": 9668,
+      "end": 9683
+    },
+    {
+      "text": "5",
+      "label": "CARDINAL",
+      "start": 9813,
+      "end": 9814
+    },
+    {
+      "text": "6",
+      "label": "DATE",
+      "start": 9816,
+      "end": 9817
+    },
+    {
+      "text": "7",
+      "label": "DATE",
+      "start": 9819,
+      "end": 9820
+    },
+    {
+      "text": "8",
+      "label": "DATE",
+      "start": 9822,
+      "end": 9823
+    },
+    {
+      "text": "Wonder Woman",
+      "label": "PERSON",
+      "start": 9928,
+      "end": 9940
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 10252,
+      "end": 10255
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 10370,
+      "end": 10375
+    }
+  ],
+  "entity_types": {
+    "DATE": 13,
+    "CARDINAL": 11,
+    "ORDINAL": 6,
+    "QUANTITY": 2,
+    "MONEY": 1,
+    "TIME": 4,
+    "ORG": 1,
+    "PRODUCT": 1,
+    "PERSON": 2
+  },
+  "pos_distribution": {
+    "SPACE": 1,
+    "PRON": 317,
+    "SCONJ": 39,
+    "VERB": 285,
+    "AUX": 135,
+    "ADV": 138,
+    "DET": 156,
+    "ADJ": 147,
+    "NOUN": 380,
+    "ADP": 163,
+    "PUNCT": 202,
+    "CCONJ": 89,
+    "PROPN": 12,
+    "PART": 68,
+    "INTJ": 7,
+    "NUM": 25
+  },
+  "sentences": [
+    "What if I told you there was something that you can do right now that would have an immediate positive benefit for your brain, including your mood and your focus?",
+    "And what if I told you that same thing could actually last a long time and protect your brain from different conditions like depression, Alzheimer's disease or dementia?",
+    "Would you do it?",
+    "Yes, I am talking about the powerful effects of physical activity that is simply moving your body, has immediate long lasting and protective benefits for your brain and they can last for the rest of your life.",
+    "So what I want to do today is tell you a story about how I use my deep understanding of neuroscience as a professor of neuroscience to essentially do an experiment on myself in which I discovered the science underlying why exercise is the most transformative thing that you can do for your brain today.",
+    "Now as a neuroscientist, I know that our brain, that is the thing in our head right now, that is the most complex structure known to humankind.",
+    "But it's one thing to talk about the brain and it's another to see it.",
+    "So here is a real preserved human brain and it's going to illustrate two key areas that we're going to talk about today.",
+    "The first is the prefrontal cortex right behind your forehead, critical for things like decision-making, focus, attention and your personality.",
+    "The second key area is located in the temporal lobe shown right here."
+  ],
+  "noun_chunks": [
+    " What",
+    "I",
+    "you",
+    "something",
+    "that",
+    "you",
+    "that",
+    "an immediate positive benefit",
+    "your brain",
+    "your mood",
+    "your focus",
+    "I",
+    "you",
+    "that same thing",
+    "a long time",
+    "your brain",
+    "different conditions",
+    "depression",
+    "Alzheimer's disease",
+    "dementia",
+    "you",
+    "it",
+    "I",
+    "the powerful effects",
+    "physical activity",
+    "that",
+    "your body",
+    "immediate long lasting and protective benefits",
+    "your brain",
+    "they",
+    "the rest",
+    "your life",
+    "what",
+    "I",
+    "you",
+    "a story",
+    "I",
+    "my deep understanding",
+    "neuroscience",
+    "a professor",
+    "neuroscience",
+    "an experiment",
+    "myself",
+    "which",
+    "I",
+    "the science",
+    "exercise",
+    "the most transformative thing",
+    "that",
+    "you"
+  ],
+  "key_insights": {
+    "most_common_entity_type": "DATE",
+    "has_person_mentions": true,
+    "has_organization_mentions": true,
+    "has_location_mentions": false,
+    "has_date_time_mentions": true
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "source_file": "arj7oStGLkU.txt",
+  "statistics": {
+    "char_count": 12285,
+    "word_count": 2668,
+    "sentence_count": 159,
+    "entity_count": 66,
+    "noun_chunk_count": 657
+  },
+  "entities": [
+    {
+      "text": "the first week",
+      "label": "DATE",
+      "start": 257,
+      "end": 271
+    },
+    {
+      "text": "some heavier days later",
+      "label": "DATE",
+      "start": 282,
+      "end": 305
+    },
+    {
+      "text": "90",
+      "label": "CARDINAL",
+      "start": 596,
+      "end": 598
+    },
+    {
+      "text": "a year",
+      "label": "DATE",
+      "start": 652,
+      "end": 658
+    },
+    {
+      "text": "the year",
+      "label": "DATE",
+      "start": 851,
+      "end": 859
+    },
+    {
+      "text": "the middle months",
+      "label": "DATE",
+      "start": 915,
+      "end": 932
+    },
+    {
+      "text": "Those first few months",
+      "label": "DATE",
+      "start": 1110,
+      "end": 1132
+    },
+    {
+      "text": "those middle months",
+      "label": "DATE",
+      "start": 1231,
+      "end": 1250
+    },
+    {
+      "text": "two months",
+      "label": "DATE",
+      "start": 1331,
+      "end": 1341
+    },
+    {
+      "text": "one month",
+      "label": "DATE",
+      "start": 1354,
+      "end": 1363
+    },
+    {
+      "text": "two weeks",
+      "label": "DATE",
+      "start": 1380,
+      "end": 1389
+    },
+    {
+      "text": "one day",
+      "label": "DATE",
+      "start": 1395,
+      "end": 1402
+    },
+    {
+      "text": "three days",
+      "label": "DATE",
+      "start": 1416,
+      "end": 1426
+    },
+    {
+      "text": "90",
+      "label": "CARDINAL",
+      "start": 1525,
+      "end": 1527
+    },
+    {
+      "text": "over 72 hours",
+      "label": "TIME",
+      "start": 1534,
+      "end": 1547
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 1561,
+      "end": 1564
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 1569,
+      "end": 1572
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 1619,
+      "end": 1622
+    },
+    {
+      "text": "a week later",
+      "label": "DATE",
+      "start": 1763,
+      "end": 1775
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 2150,
+      "end": 2155
+    },
+    {
+      "text": "a couple of years ago",
+      "label": "DATE",
+      "start": 2221,
+      "end": 2242
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 2807,
+      "end": 2812
+    },
+    {
+      "text": "Wikipedia",
+      "label": "ORG",
+      "start": 3519,
+      "end": 3528
+    },
+    {
+      "text": "Nancy Kerrigan-",
+      "label": "PERSON",
+      "start": 3541,
+      "end": 3556
+    },
+    {
+      "text": "Tanya Harding",
+      "label": "PERSON",
+      "start": 3556,
+      "end": 3569
+    },
+    {
+      "text": "10 minutes ago",
+      "label": "TIME",
+      "start": 3724,
+      "end": 3738
+    },
+    {
+      "text": "YouTube",
+      "label": "ORG",
+      "start": 3775,
+      "end": 3782
+    },
+    {
+      "text": "Richard Feynman",
+      "label": "PERSON",
+      "start": 3817,
+      "end": 3832
+    },
+    {
+      "text": "Justin Bieber's",
+      "label": "ORG",
+      "start": 3914,
+      "end": 3929
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 4040,
+      "end": 4045
+    },
+    {
+      "text": "fed",
+      "label": "ORG",
+      "start": 4564,
+      "end": 4567
+    },
+    {
+      "text": "Ted",
+      "label": "PERSON",
+      "start": 6896,
+      "end": 6899
+    },
+    {
+      "text": "about six months ago",
+      "label": "DATE",
+      "start": 6918,
+      "end": 6938
+    },
+    {
+      "text": "Ted",
+      "label": "PERSON",
+      "start": 6962,
+      "end": 6965
+    },
+    {
+      "text": "Ted",
+      "label": "PERSON",
+      "start": 7049,
+      "end": 7052
+    },
+    {
+      "text": "one day",
+      "label": "DATE",
+      "start": 7277,
+      "end": 7284
+    },
+    {
+      "text": "Google Earth",
+      "label": "LOC",
+      "start": 7409,
+      "end": 7421
+    },
+    {
+      "text": "India",
+      "label": "GPE",
+      "start": 7454,
+      "end": 7459
+    },
+    {
+      "text": "200 feet",
+      "label": "QUANTITY",
+      "start": 7465,
+      "end": 7473
+    },
+    {
+      "text": "two and a half hours",
+      "label": "DATE",
+      "start": 7520,
+      "end": 7540
+    },
+    {
+      "text": "India",
+      "label": "GPE",
+      "start": 7611,
+      "end": 7616
+    },
+    {
+      "text": "that day",
+      "label": "DATE",
+      "start": 7640,
+      "end": 7648
+    },
+    {
+      "text": "six months",
+      "label": "DATE",
+      "start": 7653,
+      "end": 7663
+    },
+    {
+      "text": "four",
+      "label": "CARDINAL",
+      "start": 7676,
+      "end": 7680
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 7690,
+      "end": 7693
+    },
+    {
+      "text": "Ted",
+      "label": "PERSON",
+      "start": 7722,
+      "end": 7725
+    },
+    {
+      "text": "a few seconds later",
+      "label": "TIME",
+      "start": 7904,
+      "end": 7923
+    },
+    {
+      "text": "Mayhem",
+      "label": "GPE",
+      "start": 7947,
+      "end": 7953
+    },
+    {
+      "text": "two weeks",
+      "label": "DATE",
+      "start": 8271,
+      "end": 8280
+    },
+    {
+      "text": "all night",
+      "label": "TIME",
+      "start": 8401,
+      "end": 8410
+    },
+    {
+      "text": "eight",
+      "label": "CARDINAL",
+      "start": 8421,
+      "end": 8426
+    },
+    {
+      "text": "three",
+      "label": "CARDINAL",
+      "start": 8469,
+      "end": 8474
+    },
+    {
+      "text": "just a couple years ago",
+      "label": "DATE",
+      "start": 8621,
+      "end": 8644
+    },
+    {
+      "text": "thousands",
+      "label": "CARDINAL",
+      "start": 8703,
+      "end": 8712
+    },
+    {
+      "text": "PhD",
+      "label": "WORK_OF_ART",
+      "start": 8923,
+      "end": 8926
+    },
+    {
+      "text": "two",
+      "label": "CARDINAL",
+      "start": 9434,
+      "end": 9437
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 9493,
+      "end": 9498
+    },
+    {
+      "text": "second",
+      "label": "ORDINAL",
+      "start": 9696,
+      "end": 9702
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 9940,
+      "end": 9945
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 9977,
+      "end": 9982
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 11682,
+      "end": 11685
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 11734,
+      "end": 11737
+    },
+    {
+      "text": "every week",
+      "label": "DATE",
+      "start": 11746,
+      "end": 11756
+    },
+    {
+      "text": "90-year",
+      "label": "DATE",
+      "start": 11762,
+      "end": 11769
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 12221,
+      "end": 12226
+    },
+    {
+      "text": "today",
+      "label": "DATE",
+      "start": 12238,
+      "end": 12243
+    }
+  ],
+  "entity_types": {
+    "DATE": 29,
+    "CARDINAL": 13,
+    "TIME": 4,
+    "ORG": 4,
+    "PERSON": 7,
+    "LOC": 1,
+    "GPE": 3,
+    "QUANTITY": 1,
+    "WORK_OF_ART": 1,
+    "ORDINAL": 3
+  },
+  "pos_distribution": {
+    "SPACE": 1,
+    "ADV": 183,
+    "ADP": 217,
+    "NOUN": 433,
+    "PUNCT": 308,
+    "PRON": 329,
+    "AUX": 172,
+    "DET": 246,
+    "VERB": 315,
+    "PART": 87,
+    "SCONJ": 56,
+    "ADJ": 139,
+    "CCONJ": 120,
+    "NUM": 30,
+    "PROPN": 22,
+    "INTJ": 11
+  },
+  "sentences": [
+    "So in college, I was a government major, which means I had to write a lot of papers.",
+    "Now when a normal student writes a paper, they might spread the workout a little like this.",
+    "So you know, you get started maybe a little slowly, but you get enough done in the first week that with some heavier days later on, everything gets done and things taste civil.",
+    "And I would want to do that like that.",
+    "That would be the plan.",
+    "I would have it all ready to go, but then that's actually the paper would come along",
+    "and then I would kind of do this.",
+    "And that would happen every single paper.",
+    "But then came my 90-page senior thesis.",
+    "A paper you're supposed to spend a year on."
+  ],
+  "noun_chunks": [
+    "college",
+    "I",
+    "a government major",
+    "which",
+    "I",
+    "a lot",
+    "papers",
+    "a normal student",
+    "a paper",
+    "they",
+    "the workout",
+    "this",
+    "you",
+    "you",
+    "you",
+    "the first week",
+    "everything",
+    "things",
+    "I",
+    "that",
+    "that",
+    "That",
+    "the plan",
+    "I",
+    "it",
+    "all",
+    "that",
+    "the paper",
+    "I",
+    "this",
+    "that",
+    "every single paper",
+    "my 90-page senior thesis",
+    "A paper",
+    "you",
+    "a year",
+    "I",
+    "a paper",
+    "my normal workflow",
+    "an option",
+    "It",
+    "way too big a project",
+    "I",
+    "things",
+    "I",
+    "I",
+    "something",
+    "this",
+    "This",
+    "the year"
+  ],
+  "key_insights": {
+    "most_common_entity_type": "DATE",
+    "has_person_mentions": true,
+    "has_organization_mentions": true,
+    "has_location_mentions": true,
+    "has_date_time_mentions": true
+  }
+}

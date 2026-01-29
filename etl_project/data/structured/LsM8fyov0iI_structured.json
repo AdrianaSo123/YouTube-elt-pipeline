@@ -1,0 +1,236 @@
+{
+  "source_file": "LsM8fyov0iI.txt",
+  "statistics": {
+    "char_count": 7132,
+    "word_count": 1425,
+    "sentence_count": 80,
+    "entity_count": 21,
+    "noun_chunk_count": 354
+  },
+  "entities": [
+    {
+      "text": "Apollo",
+      "label": "ORG",
+      "start": 358,
+      "end": 364
+    },
+    {
+      "text": "just a few days",
+      "label": "DATE",
+      "start": 414,
+      "end": 429
+    },
+    {
+      "text": "PhD",
+      "label": "WORK_OF_ART",
+      "start": 902,
+      "end": 905
+    },
+    {
+      "text": "four years ago",
+      "label": "DATE",
+      "start": 962,
+      "end": 976
+    },
+    {
+      "text": "PhD",
+      "label": "WORK_OF_ART",
+      "start": 1081,
+      "end": 1084
+    },
+    {
+      "text": "a few years",
+      "label": "DATE",
+      "start": 1177,
+      "end": 1188
+    },
+    {
+      "text": "first",
+      "label": "ORDINAL",
+      "start": 1992,
+      "end": 1997
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 2695,
+      "end": 2698
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 2947,
+      "end": 2950
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 3653,
+      "end": 3656
+    },
+    {
+      "text": "at least one",
+      "label": "CARDINAL",
+      "start": 4437,
+      "end": 4449
+    },
+    {
+      "text": "up to 46%",
+      "label": "PERCENT",
+      "start": 4529,
+      "end": 4538
+    },
+    {
+      "text": "the age of 40",
+      "label": "DATE",
+      "start": 4554,
+      "end": 4567
+    },
+    {
+      "text": "One quarter",
+      "label": "CARDINAL",
+      "start": 4717,
+      "end": 4728
+    },
+    {
+      "text": "the United States",
+      "label": "GPE",
+      "start": 4742,
+      "end": 4759
+    },
+    {
+      "text": "one",
+      "label": "CARDINAL",
+      "start": 4793,
+      "end": 4796
+    },
+    {
+      "text": "300 years",
+      "label": "DATE",
+      "start": 5120,
+      "end": 5129
+    },
+    {
+      "text": "the past 300 years",
+      "label": "DATE",
+      "start": 5143,
+      "end": 5161
+    },
+    {
+      "text": "over 100 years",
+      "label": "DATE",
+      "start": 5356,
+      "end": 5370
+    },
+    {
+      "text": "PhD",
+      "label": "WORK_OF_ART",
+      "start": 5824,
+      "end": 5827
+    },
+    {
+      "text": "half",
+      "label": "CARDINAL",
+      "start": 6181,
+      "end": 6185
+    }
+  ],
+  "entity_types": {
+    "ORG": 1,
+    "DATE": 7,
+    "WORK_OF_ART": 3,
+    "ORDINAL": 1,
+    "CARDINAL": 7,
+    "PERCENT": 1,
+    "GPE": 1
+  },
+  "pos_distribution": {
+    "SPACE": 1,
+    "SCONJ": 54,
+    "PRON": 179,
+    "AUX": 100,
+    "DET": 113,
+    "NOUN": 259,
+    "PUNCT": 123,
+    "VERB": 159,
+    "ADJ": 100,
+    "ADP": 144,
+    "PART": 39,
+    "CCONJ": 47,
+    "ADV": 80,
+    "PROPN": 7,
+    "NUM": 16,
+    "INTJ": 5
+  },
+  "sentences": [
+    "",
+    "When I was a kid, my uncle would tell me these great stories about his aerospace engineering career.",
+    "He used to tell me all about the machinery and the designs that he built throughout his life.",
+    "And always said he'd take the perfect career for himself because of all the cool stuff he was able to build.",
+    "Once he told me about working in the nose cone of an Apollo rocket, fixing some sensitive piece of equipment just a few days before it's launch.",
+    "I was enamored by this.",
+    "Listening to his stories had me daydreaming about all the innovative technology that I could build.",
+    "And it's what inspired me to become an engineer too.",
+    "Since going down this path, I've learned there's more to engineering than just the amazing stuff we build.",
+    "There's also a vital responsibility in the work, and sometimes with the ability to save human life."
+  ],
+  "noun_chunks": [
+    "I",
+    "a kid",
+    "my uncle",
+    "me",
+    "these great stories",
+    "his aerospace engineering career",
+    "He",
+    "me",
+    "the machinery",
+    "the designs",
+    "that",
+    "he",
+    "his life",
+    "he",
+    "the perfect career",
+    "himself",
+    "all the cool stuff",
+    "he",
+    "he",
+    "me",
+    "the nose cone",
+    "an Apollo rocket",
+    "some sensitive piece",
+    "equipment",
+    "it",
+    "launch",
+    "I",
+    "this",
+    "his stories",
+    "me",
+    "all the innovative technology",
+    "that",
+    "I",
+    "it",
+    "what",
+    "me",
+    "an engineer",
+    "this path",
+    "I",
+    "engineering",
+    "just the amazing stuff",
+    "we",
+    "a vital responsibility",
+    "the work",
+    "the ability",
+    "human life",
+    "engineers",
+    "people",
+    "this",
+    "what"
+  ],
+  "key_insights": {
+    "most_common_entity_type": "DATE",
+    "has_person_mentions": false,
+    "has_organization_mentions": true,
+    "has_location_mentions": true,
+    "has_date_time_mentions": true
+  }
+}

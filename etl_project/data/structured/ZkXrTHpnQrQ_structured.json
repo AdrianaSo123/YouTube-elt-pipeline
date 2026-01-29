@@ -1,0 +1,276 @@
+{
+  "source_file": "ZkXrTHpnQrQ.txt",
+  "statistics": {
+    "char_count": 5788,
+    "word_count": 1070,
+    "sentence_count": 53,
+    "entity_count": 28,
+    "noun_chunk_count": 276
+  },
+  "entities": [
+    {
+      "text": "AI",
+      "label": "ORG",
+      "start": 104,
+      "end": 106
+    },
+    {
+      "text": "America",
+      "label": "GPE",
+      "start": 340,
+      "end": 347
+    },
+    {
+      "text": "AI",
+      "label": "ORG",
+      "start": 878,
+      "end": 880
+    },
+    {
+      "text": "English",
+      "label": "LANGUAGE",
+      "start": 944,
+      "end": 951
+    },
+    {
+      "text": "English",
+      "label": "LANGUAGE",
+      "start": 984,
+      "end": 991
+    },
+    {
+      "text": "AI",
+      "label": "GPE",
+      "start": 1235,
+      "end": 1237
+    },
+    {
+      "text": "Nigeria",
+      "label": "GPE",
+      "start": 1284,
+      "end": 1291
+    },
+    {
+      "text": "AI",
+      "label": "ORG",
+      "start": 1695,
+      "end": 1697
+    },
+    {
+      "text": "AI",
+      "label": "GPE",
+      "start": 1884,
+      "end": 1886
+    },
+    {
+      "text": "AI",
+      "label": "GPE",
+      "start": 1983,
+      "end": 1985
+    },
+    {
+      "text": "Spotify",
+      "label": "ORG",
+      "start": 2149,
+      "end": 2156
+    },
+    {
+      "text": "Spotify",
+      "label": "ORG",
+      "start": 2700,
+      "end": 2707
+    },
+    {
+      "text": "LaBoubou",
+      "label": "GPE",
+      "start": 3064,
+      "end": 3072
+    },
+    {
+      "text": "Dubai",
+      "label": "GPE",
+      "start": 3076,
+      "end": 3081
+    },
+    {
+      "text": "LaBoubou",
+      "label": "GPE",
+      "start": 3313,
+      "end": 3321
+    },
+    {
+      "text": "LaBoubou",
+      "label": "GPE",
+      "start": 3401,
+      "end": 3409
+    },
+    {
+      "text": "TikTok",
+      "label": "ORG",
+      "start": 3569,
+      "end": 3575
+    },
+    {
+      "text": "Spotify",
+      "label": "GPE",
+      "start": 3897,
+      "end": 3904
+    },
+    {
+      "text": "TikTok",
+      "label": "ORG",
+      "start": 3962,
+      "end": 3968
+    },
+    {
+      "text": "LaBoubou",
+      "label": "ORG",
+      "start": 4003,
+      "end": 4011
+    },
+    {
+      "text": "Iran",
+      "label": "GPE",
+      "start": 4493,
+      "end": 4497
+    },
+    {
+      "text": "Iranian",
+      "label": "NORP",
+      "start": 4584,
+      "end": 4591
+    },
+    {
+      "text": "Elon Musk",
+      "label": "PERSON",
+      "start": 4659,
+      "end": 4668
+    },
+    {
+      "text": "Brock",
+      "label": "PERSON",
+      "start": 4708,
+      "end": 4713
+    },
+    {
+      "text": "millions",
+      "label": "CARDINAL",
+      "start": 4848,
+      "end": 4856
+    },
+    {
+      "text": "Brock",
+      "label": "NORP",
+      "start": 4860,
+      "end": 4865
+    },
+    {
+      "text": "Musk",
+      "label": "PERSON",
+      "start": 4925,
+      "end": 4929
+    },
+    {
+      "text": "Spotify",
+      "label": "ORG",
+      "start": 5487,
+      "end": 5494
+    }
+  ],
+  "entity_types": {
+    "ORG": 9,
+    "GPE": 11,
+    "LANGUAGE": 2,
+    "NORP": 2,
+    "PERSON": 3,
+    "CARDINAL": 1
+  },
+  "pos_distribution": {
+    "SPACE": 1,
+    "SCONJ": 53,
+    "ADJ": 85,
+    "AUX": 72,
+    "PRON": 127,
+    "VERB": 152,
+    "ADV": 72,
+    "PUNCT": 63,
+    "PART": 35,
+    "CCONJ": 44,
+    "PROPN": 34,
+    "NOUN": 168,
+    "ADP": 87,
+    "DET": 76,
+    "INTJ": 2
+  },
+  "sentences": [
+    "How sure are you that you can tell what's real online?",
+    "You might think it's easy to spot and obviously AI generated image and you're probably aware that algorithms are biased in some way.",
+    "But all the evidence is suggesting that we're pretty bad at understanding that on a subconscious level.",
+    "Take for example the growing perception gap in America.",
+    "We keep over and over estimating how extreme other people's political beliefs are and this is only getting worse with social media because algorithms show us the most extreme picture of reality.",
+    "As an etymologist and content creator I always see controversial messages go more viral because they generate more engagement than a neutral perspective.",
+    "But that means we all end up seeing this more extreme version of reality and we're clearly starting to confuse that with actual reality.",
+    "The same thing is currently happening with AI chatbots because you probably assume that chatbots is speaking English to you except it's not speaking English in the same way that the algorithm's not showing you reality.",
+    "There are always distortions depending on what goes into the model and how it's trained.",
+    "Like we know that chatbots says delve at way higher rates than usual, possibly because open AI outsourced its training process to workers in Nigeria who do actually say delve more frequently."
+  ],
+  "noun_chunks": [
+    "you",
+    "you",
+    "what",
+    "You",
+    "it",
+    "image",
+    "you",
+    "algorithms",
+    "some way",
+    "all the evidence",
+    "we",
+    "a subconscious level",
+    "example",
+    "the growing perception gap",
+    "America",
+    "We",
+    "how extreme other people's political beliefs",
+    "this",
+    "social media",
+    "algorithms",
+    "us",
+    "the most extreme picture",
+    "reality",
+    "an etymologist and content creator",
+    "I",
+    "controversial messages",
+    "they",
+    "more engagement",
+    "a neutral perspective",
+    "that",
+    "we",
+    "all",
+    "this more extreme version",
+    "reality",
+    "we",
+    "that",
+    "actual reality",
+    "The same thing",
+    "AI chatbots",
+    "you",
+    "chatbots",
+    "English",
+    "you",
+    "it",
+    "English",
+    "the same way",
+    "the algorithm",
+    "you",
+    "reality",
+    "distortions"
+  ],
+  "key_insights": {
+    "most_common_entity_type": "GPE",
+    "has_person_mentions": true,
+    "has_organization_mentions": true,
+    "has_location_mentions": true,
+    "has_date_time_mentions": false
+  }
+}
